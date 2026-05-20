@@ -1,0 +1,15 @@
+# Byte-compiled
+__pycache__/
+*.pyc
+
+# Data
+data/knowledge_base/
+data/logs/
+data/reports/
+
+# Environment
+.env
+
+# IDE
+.vscode/
+.idea/
